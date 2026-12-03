@@ -1,6 +1,6 @@
 # PC-CS-F022 · 隐婚影后
 
-国产真人剧 / 女 · `actress,elegant,secret`
+国产真人剧 / 现代 / 女 · `actress,elegant,secret`
 
 ![PC-CS-F022](../sheets/realistic/female/PC-CS-F022.png)
 

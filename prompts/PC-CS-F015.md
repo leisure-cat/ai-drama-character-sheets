@@ -1,6 +1,6 @@
 # PC-CS-F015 · 顶流女明星
 
-国产真人剧 / 女 · `star,glam,celebrity`
+国产真人剧 / 现代 / 女 · `star,glam,celebrity`
 
 ![PC-CS-F015](../sheets/realistic/female/PC-CS-F015.png)
 

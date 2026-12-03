@@ -1,6 +1,6 @@
 # PC-CS-M012 · 贴身保镖
 
-国产真人剧 / 男 · `bodyguard,loyal,tough`
+国产真人剧 / 现代 / 男 · `bodyguard,loyal,tough`
 
 ![PC-CS-M012](../sheets/realistic/male/PC-CS-M012.png)
 

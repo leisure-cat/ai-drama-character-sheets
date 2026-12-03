@@ -1,6 +1,6 @@
 # PC-CS-F009 · 女律师大佬
 
-国产真人剧 / 女 · `lawyer,power,sharp`
+国产真人剧 / 现代 / 女 · `lawyer,power,sharp`
 
 ![PC-CS-F009](../sheets/realistic/female/PC-CS-F009.png)
 

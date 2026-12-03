@@ -1,6 +1,6 @@
 # PC-CS-F028 · 替嫁新娘·婚纱
 
-国产真人剧 / 女 · `bride,wedding,romance`
+国产真人剧 / 现代 / 女 · `bride,wedding,romance`
 
 ![PC-CS-F028](../sheets/realistic/female/PC-CS-F028.png)
 

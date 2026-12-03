@@ -1,6 +1,6 @@
 # PC-CS-F032 · 科学家
 
-国产真人剧 / 女 · `scientist,genius,cold`
+国产真人剧 / 现代 / 女 · `scientist,genius,cold`
 
 ![PC-CS-F032](../sheets/realistic/female/PC-CS-F032.png)
 

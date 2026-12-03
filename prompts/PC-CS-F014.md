@@ -1,6 +1,6 @@
 # PC-CS-F014 · 总裁秘书
 
-国产真人剧 / 女 · `secretary,office,elegant`
+国产真人剧 / 现代 / 女 · `secretary,office,elegant`
 
 ![PC-CS-F014](../sheets/realistic/female/PC-CS-F014.png)
 

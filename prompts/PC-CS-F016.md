@@ -1,6 +1,6 @@
 # PC-CS-F016 · 大学校花
 
-国产真人剧 / 女 · `campus-belle,sweet,fresh`
+国产真人剧 / 现代 / 女 · `campus-belle,sweet,fresh`
 
 ![PC-CS-F016](../sheets/realistic/female/PC-CS-F016.png)
 

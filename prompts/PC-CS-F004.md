@@ -1,6 +1,6 @@
 # PC-CS-F004 · 白月光
 
-国产真人剧 / 女 · `first-love,elegant,gentle`
+国产真人剧 / 现代 / 女 · `first-love,elegant,gentle`
 
 ![PC-CS-F004](../sheets/realistic/female/PC-CS-F004.png)
 

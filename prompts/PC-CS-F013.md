@@ -1,6 +1,6 @@
 # PC-CS-F013 · 重生复仇女主
 
-国产真人剧 / 女 · `reborn,revenge,queen`
+国产真人剧 / 现代 / 女 · `reborn,revenge,queen`
 
 ![PC-CS-F013](../sheets/realistic/female/PC-CS-F013.png)
 

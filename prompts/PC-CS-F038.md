@@ -1,6 +1,6 @@
 # PC-CS-F038 · 女董事长
 
-国产真人剧 / 女 · `chairwoman,power,mature`
+国产真人剧 / 现代 / 女 · `chairwoman,power,mature`
 
 ![PC-CS-F038](../sheets/realistic/female/PC-CS-F038.png)
 

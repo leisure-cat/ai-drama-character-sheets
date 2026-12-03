@@ -1,6 +1,6 @@
 # PC-CS-M014 · 电竞大神
 
-国产真人剧 / 男 · `esports,cool,gamer`
+国产真人剧 / 现代 / 男 · `esports,cool,gamer`
 
 ![PC-CS-M014](../sheets/realistic/male/PC-CS-M014.png)
 

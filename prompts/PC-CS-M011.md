@@ -1,6 +1,6 @@
 # PC-CS-M011 · 神医
 
-国产真人剧 / 男 · `doctor,genius,cool`
+国产真人剧 / 现代 / 男 · `doctor,genius,cool`
 
 ![PC-CS-M011](../sheets/realistic/male/PC-CS-M011.png)
 

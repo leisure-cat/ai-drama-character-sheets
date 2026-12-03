@@ -1,6 +1,6 @@
 # PC-CS-F006 · 骄纵豪门千金
 
-国产真人剧 / 女 · `heiress,glam,proud`
+国产真人剧 / 现代 / 女 · `heiress,glam,proud`
 
 ![PC-CS-F006](../sheets/realistic/female/PC-CS-F006.png)
 

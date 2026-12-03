@@ -1,6 +1,6 @@
 # PC-CS-M020 · 白衣贵公子
 
-国产真人剧 / 男 · `prince,elegant,rich`
+国产真人剧 / 现代 / 男 · `prince,elegant,rich`
 
 ![PC-CS-M020](../sheets/realistic/male/PC-CS-M020.png)
 

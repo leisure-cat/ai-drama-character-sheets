@@ -1,6 +1,6 @@
 # PC-CS-M013 · 高冷校草
 
-国产真人剧 / 男 · `campus-heartthrob,cool,youth`
+国产真人剧 / 现代 / 男 · `campus-heartthrob,cool,youth`
 
 ![PC-CS-M013](../sheets/realistic/male/PC-CS-M013.png)
 

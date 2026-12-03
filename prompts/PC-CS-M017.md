@@ -1,6 +1,6 @@
 # PC-CS-M017 · 外科医生
 
-国产真人剧 / 男 · `surgeon,calm,professional`
+国产真人剧 / 现代 / 男 · `surgeon,calm,professional`
 
 ![PC-CS-M017](../sheets/realistic/male/PC-CS-M017.png)
 

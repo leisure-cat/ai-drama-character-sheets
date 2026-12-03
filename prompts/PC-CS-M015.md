@@ -1,6 +1,6 @@
 # PC-CS-M015 · 赛车手
 
-国产真人剧 / 男 · `racer,wild,cool`
+国产真人剧 / 现代 / 男 · `racer,wild,cool`
 
 ![PC-CS-M015](../sheets/realistic/male/PC-CS-M015.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-F035 · 富二代辣妹
 
-国产真人剧 / 女 · `rich-girl,cool,street`
+国产真人剧 / 现代 / 女 · `rich-girl,cool,street`
 
 ![PC-CS-F035](../sheets/realistic/female/PC-CS-F035.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-F021 · 网红主播
 
-国产真人剧 / 女 · `influencer,glam,trendy`
+国产真人剧 / 现代 / 女 · `influencer,glam,trendy`
 
 ![PC-CS-F021](../sheets/realistic/female/PC-CS-F021.png)
 

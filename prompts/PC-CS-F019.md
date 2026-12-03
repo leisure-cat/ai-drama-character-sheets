@@ -1,6 +1,6 @@
 # PC-CS-F019 · 海归白富美
 
-国产真人剧 / 女 · `returnee,chic,confident`
+国产真人剧 / 现代 / 女 · `returnee,chic,confident`
 
 ![PC-CS-F019](../sheets/realistic/female/PC-CS-F019.png)
 

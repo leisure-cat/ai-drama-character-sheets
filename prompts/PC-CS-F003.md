@@ -1,6 +1,6 @@
 # PC-CS-F003 · 替嫁甜妻
 
-国产真人剧 / 女 · `sweet,bride,romance`
+国产真人剧 / 现代 / 女 · `sweet,bride,romance`
 
 ![PC-CS-F003](../sheets/realistic/female/PC-CS-F003.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-M001 · 冷面霸总
 
-国产真人剧 / 男 · `ceo,tycoon,cold`
+国产真人剧 / 现代 / 男 · `ceo,tycoon,cold`
 
 ![PC-CS-M001](../sheets/realistic/male/PC-CS-M001.png)
 

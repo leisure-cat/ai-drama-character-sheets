@@ -1,6 +1,6 @@
 # PC-CS-M004 · 隐藏大佬·赘婿
 
-国产真人剧 / 男 · `hidden-boss,humble,underdog`
+国产真人剧 / 现代 / 男 · `hidden-boss,humble,underdog`
 
 ![PC-CS-M004](../sheets/realistic/male/PC-CS-M004.png)
 

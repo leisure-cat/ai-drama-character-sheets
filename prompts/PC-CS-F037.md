@@ -1,6 +1,6 @@
 # PC-CS-F037 · 空姐
 
-国产真人剧 / 女 · `flight-attendant,elegant,uniform`
+国产真人剧 / 现代 / 女 · `flight-attendant,elegant,uniform`
 
 ![PC-CS-F037](../sheets/realistic/female/PC-CS-F037.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-M008 · 顶流男明星
 
-国产真人剧 / 男 · `star,idol,glam`
+国产真人剧 / 现代 / 男 · `star,idol,glam`
 
 ![PC-CS-M008](../sheets/realistic/male/PC-CS-M008.png)
 

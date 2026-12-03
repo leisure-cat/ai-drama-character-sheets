@@ -1,6 +1,6 @@
 # PC-CS-F018 · 绿茶闺蜜
 
-国产真人剧 / 女 · `frenemy,sweet,two-faced`
+国产真人剧 / 现代 / 女 · `frenemy,sweet,two-faced`
 
 ![PC-CS-F018](../sheets/realistic/female/PC-CS-F018.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-F033 · 鉴宝师
 
-国产真人剧 / 女 · `appraiser,elegant,mysterious`
+国产真人剧 / 现代 / 女 · `appraiser,elegant,mysterious`
 
 ![PC-CS-F033](../sheets/realistic/female/PC-CS-F033.png)
 

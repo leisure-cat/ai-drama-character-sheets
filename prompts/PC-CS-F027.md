@@ -1,6 +1,6 @@
 # PC-CS-F027 · 职场实习生
 
-国产真人剧 / 女 · `intern,fresh,office`
+国产真人剧 / 现代 / 女 · `intern,fresh,office`
 
 ![PC-CS-F027](../sheets/realistic/female/PC-CS-F027.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-F024 · 天才设计师
 
-国产真人剧 / 女 · `designer,genius,artsy`
+国产真人剧 / 现代 / 女 · `designer,genius,artsy`
 
 ![PC-CS-F024](../sheets/realistic/female/PC-CS-F024.png)
 

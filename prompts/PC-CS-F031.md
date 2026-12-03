@@ -1,6 +1,6 @@
 # PC-CS-F031 · 女赛车手
 
-国产真人剧 / 女 · `racer,cool,sporty`
+国产真人剧 / 现代 / 女 · `racer,cool,sporty`
 
 ![PC-CS-F031](../sheets/realistic/female/PC-CS-F031.png)
 

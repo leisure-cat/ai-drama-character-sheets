@@ -1,6 +1,6 @@
 # PC-CS-M010 · 纨绔二少
 
-国产真人剧 / 男 · `playboy,rich,flashy`
+国产真人剧 / 现代 / 男 · `playboy,rich,flashy`
 
 ![PC-CS-M010](../sheets/realistic/male/PC-CS-M010.png)
 

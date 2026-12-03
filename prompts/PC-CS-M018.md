@@ -1,6 +1,6 @@
 # PC-CS-M018 · 特警队长
 
-国产真人剧 / 男 · `swat,brave,tough`
+国产真人剧 / 现代 / 男 · `swat,brave,tough`
 
 ![PC-CS-M018](../sheets/realistic/male/PC-CS-M018.png)
 

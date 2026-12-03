@@ -1,6 +1,6 @@
 # PC-CS-F020 · 女警
 
-国产真人剧 / 女 · `police,brave,justice`
+国产真人剧 / 现代 / 女 · `police,brave,justice`
 
 ![PC-CS-F020](../sheets/realistic/female/PC-CS-F020.png)
 

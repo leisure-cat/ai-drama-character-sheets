@@ -1,6 +1,6 @@
 # PC-CS-F036 · 温婉旗袍美人
 
-国产真人剧 / 女 · `qipao,gentle,classic`
+国产真人剧 / 现代 / 女 · `qipao,gentle,classic`
 
 ![PC-CS-F036](../sheets/realistic/female/PC-CS-F036.png)
 

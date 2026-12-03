@@ -1,6 +1,6 @@
 # PC-CS-F008 · 闪婚娇妻
 
-国产真人剧 / 女 · `newlywed,sweet,soft`
+国产真人剧 / 现代 / 女 · `newlywed,sweet,soft`
 
 ![PC-CS-F008](../sheets/realistic/female/PC-CS-F008.png)
 

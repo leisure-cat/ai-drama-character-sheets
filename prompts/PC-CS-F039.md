@@ -1,6 +1,6 @@
 # PC-CS-F039 · 偶像练习生
 
-国产真人剧 / 女 · `idol,sweet,stage`
+国产真人剧 / 现代 / 女 · `idol,sweet,stage`
 
 ![PC-CS-F039](../sheets/realistic/female/PC-CS-F039.png)
 

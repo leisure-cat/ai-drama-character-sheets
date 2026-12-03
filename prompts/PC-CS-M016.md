@@ -1,6 +1,6 @@
 # PC-CS-M016 · 豪门家主
 
-国产真人剧 / 男 · `patriarch,wealthy,mature`
+国产真人剧 / 现代 / 男 · `patriarch,wealthy,mature`
 
 ![PC-CS-M016](../sheets/realistic/male/PC-CS-M016.png)
 

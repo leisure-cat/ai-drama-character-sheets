@@ -1,6 +1,6 @@
 # PC-CS-F034 · 珠宝设计师
 
-国产真人剧 / 女 · `jeweller,luxury,elegant`
+国产真人剧 / 现代 / 女 · `jeweller,luxury,elegant`
 
 ![PC-CS-F034](../sheets/realistic/female/PC-CS-F034.png)
 

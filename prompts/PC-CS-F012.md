@@ -1,6 +1,6 @@
 # PC-CS-F012 · 落魄千金
 
-国产真人剧 / 女 · `fallen-heiress,quiet,elegant`
+国产真人剧 / 现代 / 女 · `fallen-heiress,quiet,elegant`
 
 ![PC-CS-F012](../sheets/realistic/female/PC-CS-F012.png)
 

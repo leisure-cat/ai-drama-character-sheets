@@ -1,6 +1,6 @@
 # PC-CS-M019 · 新郎
 
-国产真人剧 / 男 · `groom,wedding,romance`
+国产真人剧 / 现代 / 男 · `groom,wedding,romance`
 
 ![PC-CS-M019](../sheets/realistic/male/PC-CS-M019.png)
 

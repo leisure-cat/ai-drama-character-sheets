@@ -1,6 +1,6 @@
 # PC-CS-F030 · 黑道千金
 
-国产真人剧 / 女 · `mafia-heiress,cool,dangerous`
+国产真人剧 / 现代 / 女 · `mafia-heiress,cool,dangerous`
 
 ![PC-CS-F030](../sheets/realistic/female/PC-CS-F030.png)
 

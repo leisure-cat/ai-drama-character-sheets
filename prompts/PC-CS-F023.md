@@ -1,6 +1,6 @@
 # PC-CS-F023 · 甜心护士
 
-国产真人剧 / 女 · `nurse,sweet,caring`
+国产真人剧 / 现代 / 女 · `nurse,sweet,caring`
 
 ![PC-CS-F023](../sheets/realistic/female/PC-CS-F023.png)
 

@@ -1,6 +1,6 @@
 # PC-CS-M009 · 腹黑律师
 
-国产真人剧 / 男 · `lawyer,scheming,sharp`
+国产真人剧 / 现代 / 男 · `lawyer,scheming,sharp`
 
 ![PC-CS-M009](../sheets/realistic/male/PC-CS-M009.png)
 

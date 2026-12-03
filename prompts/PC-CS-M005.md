@@ -1,6 +1,6 @@
 # PC-CS-M005 · 年下小狼狗
 
-国产真人剧 / 男 · `younger-man,puppy,cute`
+国产真人剧 / 现代 / 男 · `younger-man,puppy,cute`
 
 ![PC-CS-M005](../sheets/realistic/male/PC-CS-M005.png)
 

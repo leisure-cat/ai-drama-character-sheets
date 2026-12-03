@@ -1,6 +1,6 @@
 # PC-CS-F011 · 女保镖
 
-国产真人剧 / 女 · `bodyguard,action,cool`
+国产真人剧 / 现代 / 女 · `bodyguard,action,cool`
 
 ![PC-CS-F011](../sheets/realistic/female/PC-CS-F011.png)
 

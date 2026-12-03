@@ -1,6 +1,6 @@
 # PC-CS-F026 · 钢琴家
 
-国产真人剧 / 女 · `pianist,elegant,artistic`
+国产真人剧 / 现代 / 女 · `pianist,elegant,artistic`
 
 ![PC-CS-F026](../sheets/realistic/female/PC-CS-F026.png)
 

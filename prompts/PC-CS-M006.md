@@ -1,6 +1,6 @@
 # PC-CS-M006 · 温柔男二·钢琴家
 
-国产真人剧 / 男 · `gentle,second-lead,pianist`
+国产真人剧 / 现代 / 男 · `gentle,second-lead,pianist`
 
 ![PC-CS-M006](../sheets/realistic/male/PC-CS-M006.png)
 

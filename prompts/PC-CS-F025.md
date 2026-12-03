@@ -1,6 +1,6 @@
 # PC-CS-F025 · 酒吧老板娘
 
-国产真人剧 / 女 · `bar-owner,mature,charming`
+国产真人剧 / 现代 / 女 · `bar-owner,mature,charming`
 
 ![PC-CS-F025](../sheets/realistic/female/PC-CS-F025.png)
 

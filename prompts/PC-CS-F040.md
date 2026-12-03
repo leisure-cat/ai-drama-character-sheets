@@ -1,6 +1,6 @@
 # PC-CS-F040 · 黑莲花女主
 
-国产真人剧 / 女 · `scheming,elegant,dark`
+国产真人剧 / 现代 / 女 · `scheming,elegant,dark`
 
 ![PC-CS-F040](../sheets/realistic/female/PC-CS-F040.png)
 

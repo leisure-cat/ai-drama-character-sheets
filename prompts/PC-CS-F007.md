@@ -1,6 +1,6 @@
 # PC-CS-F007 · 恶毒女配
 
-国产真人剧 / 女 · `villainess,glam,sharp`
+国产真人剧 / 现代 / 女 · `villainess,glam,sharp`
 
 ![PC-CS-F007](../sheets/realistic/female/PC-CS-F007.png)
 

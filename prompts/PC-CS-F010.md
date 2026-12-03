@@ -1,6 +1,6 @@
 # PC-CS-F010 · 神医女主
 
-国产真人剧 / 女 · `doctor,genius,cool`
+国产真人剧 / 现代 / 女 · `doctor,genius,cool`
 
 ![PC-CS-F010](../sheets/realistic/female/PC-CS-F010.png)
 

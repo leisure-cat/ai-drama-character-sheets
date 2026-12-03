@@ -1,6 +1,6 @@
 # PC-CS-F001 · 清醒大女主·女总裁
 
-国产真人剧 / 女 · `ceo,queen,power`
+国产真人剧 / 现代 / 女 · `ceo,queen,power`
 
 ![PC-CS-F001](../sheets/realistic/female/PC-CS-F001.png)
 

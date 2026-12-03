@@ -1,6 +1,6 @@
 # PC-CS-F002 · 真千金复仇
 
-国产真人剧 / 女 · `heiress,revenge,cool`
+国产真人剧 / 现代 / 女 · `heiress,revenge,cool`
 
 ![PC-CS-F002](../sheets/realistic/female/PC-CS-F002.png)
 

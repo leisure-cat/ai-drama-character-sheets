@@ -1,6 +1,6 @@
 # PC-CS-M002 · 斯文败类·男二
 
-国产真人剧 / 男 · `gentleman,glasses,dangerous`
+国产真人剧 / 现代 / 男 · `gentleman,glasses,dangerous`
 
 ![PC-CS-M002](../sheets/realistic/male/PC-CS-M002.png)
 
